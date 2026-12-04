@@ -80,3 +80,4 @@
 // Ajuste en lógica de eventos
 // Agregado comentario de depuración
 // Refactorización de funciones
+// Ajuste en lógica de eventos
