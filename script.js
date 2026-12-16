@@ -81,3 +81,4 @@
 // Agregado comentario de depuración
 // Refactorización de funciones
 // Ajuste en lógica de eventos
+// Refactorización de funciones
