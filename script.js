@@ -82,3 +82,4 @@
 // Refactorización de funciones
 // Ajuste en lógica de eventos
 // Refactorización de funciones
+// Optimización de función
